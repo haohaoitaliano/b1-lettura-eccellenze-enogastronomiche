@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#285943">
+  <meta name="description" content="Esercizio interattivo A2–B1 di lettura e lessico sulle eccellenze enogastronomiche italiane.">
+  <title>Eccellenze enogastronomiche | 好好意语</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand" aria-label="好好意语 Haohao Italiano">
+      <span class="brand-mark" aria-hidden="true">好</span>
+      <span><strong>好好意语</strong><small>Haohao Italiano</small></span>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="course-heading" aria-labelledby="course-title">
+      <p class="eyebrow">A2–B1 · Lettura e lessico</p>
+      <h1 id="course-title">Eccellenze<br><span>enogastronomiche</span></h1>
+      <p>Leggere, completare e arricchire il lessico.</p>
+    </section>
+
+    <nav class="progress" aria-label="Progresso dell'attività">
+      <p><span id="progress-label">Parte 1 · Leggi e completa</span><span id="progress-percent">20%</span></p>
+      <div class="progress-track" aria-hidden="true"><span id="progress-fill"></span></div>
+      <div class="steps" aria-hidden="true">
+        <span class="active">1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+      </div>
+    </nav>
+
+    <section class="page active" data-page="1" aria-labelledby="reading-title">
+      <article class="card reading-card">
+        <p class="part-label">Parte 1 · Leggi e completa</p>
+        <h2 id="reading-title">Eccellenze enogastronomiche</h2>
+        <p class="instruction"><strong>Leggi il testo e completa con le parole dell’elenco.</strong><br><span>阅读文章，点击空格并选择合适的单词完成填空。</span></p>
+
+        <div class="reading-progress" aria-live="polite">
+          <span>Completamento · 完成进度</span>
+          <strong id="reading-count">0/6</strong>
+        </div>
+
+        <div class="word-bank" aria-label="Parole disponibili">
+          <p>Parole dell’elenco</p>
+          <div id="word-options"></div>
+        </div>
+
+        <div class="reading-text" id="reading-text">
+          <p>Il Made in Italy all’estero è simbolo di qualità, genuinità e rispetto delle tradizioni. L’agroalimentare italiano nel mondo ha un <button class="gap" type="button" data-gap="0" aria-label="Spazio 1: scegli una parola"><span class="gap-number">1</span><span class="gap-value">scegli</span></button> di più di 50 miliardi di euro, con esportazioni prevalenti in Germania, Francia, Stati Uniti, Regno Unito, Spagna e in <button class="gap" type="button" data-gap="1" aria-label="Spazio 2: scegli una parola"><span class="gap-number">2</span><span class="gap-value">scegli</span></button> in molti altri Paesi.</p>
+          <p>Il grande patrimonio di <button class="gap" type="button" data-gap="2" aria-label="Spazio 3: scegli una parola"><span class="gap-number">3</span><span class="gap-value">scegli</span></button> agroalimentari italiani viene valorizzato e protetto con diversi <button class="gap" type="button" data-gap="3" aria-label="Spazio 4: scegli una parola"><span class="gap-number">4</span><span class="gap-value">scegli</span></button>, come DOC, DOP e IGP* che identificano un prodotto originario di un particolare territorio e danno a chi compra informazioni chiare sulla qualità e le caratteristiche delle eccellenze enogastronomiche.</p>
+          <p>La richiesta di prodotti italiani all’estero non ha subito crisi neanche durante la pandemia del 2020. L’emergenza sanitaria Covid-19 ha comportato in un certo senso una svolta salutista, vale a dire una maggiore attenzione dei <button class="gap" type="button" data-gap="4" aria-label="Spazio 5: scegli una parola"><span class="gap-number">5</span><span class="gap-value">scegli</span></button> alla scelta di prodotti amici del benessere come quelli della dieta mediterranea. Ma quali sono i prodotti alimentari italiani più <button class="gap" type="button" data-gap="5" aria-label="Spazio 6: scegli una parola"><span class="gap-number">6</span><span class="gap-value">scegli</span></button> nel mondo?</p>
+        </div>
+
+        <p class="footnote"><strong>*DOC:</strong> Denominazione di Origine Controllata, <strong>DOP:</strong> Denominazione di Origine Protetta, <strong>IGP:</strong> Indicazione Geografica Protetta.</p>
+        <div class="feedback" id="reading-feedback" aria-live="polite"></div>
+        <div class="actions">
+          <button class="primary" id="check-reading" type="button" disabled>Controlla <span>检查答案</span></button>
+          <button class="primary" id="continue-reading" type="button" hidden>Continua <span aria-hidden="true">→</span></button>
+        </div>
+      </article>
+    </section>
+
+    <section class="page" data-page="2" aria-labelledby="group-one-title" hidden>
+      <article class="card matching-card" data-group="one">
+        <p class="part-label">Parte 2 · Lessico · Gruppo 1</p>
+        <h2 id="group-one-title">Parole chiave</h2>
+        <p class="instruction"><strong>Abbina le parole e le espressioni al loro significato.</strong><br><span>先点击左侧词汇，再点击右侧对应的意大利语释义。提交前可以重新配对。</span></p>
+        <div class="match-status" aria-live="polite">Seleziona prima una parola a sinistra. <span>请先选择左侧词汇。</span></div>
+        <div class="matching-board">
+          <svg class="connection-layer" aria-hidden="true"></svg>
+          <div class="match-column word-list" aria-label="Parole italiane"></div>
+          <div class="match-column meaning-list" aria-label="Significati in italiano"></div>
+        </div>
+        <div class="feedback match-feedback" aria-live="polite"></div>
+        <div class="actions split-actions">
+          <button class="secondary previous" type="button" data-target="1">← Indietro <span>返回</span></button>
+          <button class="secondary retry-match" type="button" hidden>Modifica <span>修改配对</span></button>
+          <button class="primary check-match" type="button" disabled>Controlla <span>检查答案</span></button>
+          <button class="primary continue-match" type="button" data-target="3" hidden>Continua <span aria-hidden="true">→</span></button>
+        </div>
+      </article>
+    </section>
+
+    <section class="page" data-page="3" aria-labelledby="group-two-title" hidden>
+      <article class="card matching-card" data-group="two">
+        <p class="part-label">Parte 2 · Lessico · Gruppo 2</p>
+        <h2 id="group-two-title">Espressioni utili</h2>
+        <p class="instruction"><strong>Abbina le parole e le espressioni al loro significato.</strong><br><span>先点击左侧词汇，再点击右侧对应的意大利语释义。提交前可以重新配对。</span></p>
+        <div class="match-status" aria-live="polite">Seleziona prima un’espressione a sinistra. <span>请先选择左侧表达。</span></div>
+        <div class="matching-board">
+          <svg class="connection-layer" aria-hidden="true"></svg>
+          <div class="match-column word-list" aria-label="Espressioni italiane"></div>
+          <div class="match-column meaning-list" aria-label="Significati in italiano"></div>
+        </div>
+        <div class="feedback match-feedback" aria-live="polite"></div>
+        <div class="actions split-actions">
+          <button class="secondary previous" type="button" data-target="2">← Indietro <span>返回</span></button>
+          <button class="secondary retry-match" type="button" hidden>Modifica <span>修改配对</span></button>
+          <button class="primary check-match" type="button" disabled>Controlla <span>检查答案</span></button>
+          <button class="primary continue-match" type="button" data-target="4" hidden>Continua <span aria-hidden="true">→</span></button>
+        </div>
+      </article>
+    </section>
+
+    <section class="page" data-page="4" aria-labelledby="culture-title" hidden>
+      <article class="card culture-page-card">
+        <p class="part-label">Curiosità — Lo sapevi?</p>
+        <h2 id="culture-title">DOC, DOCG, DOP e IGP</h2>
+        <p class="instruction"><strong>Scopri quattro sigle importanti della cultura enogastronomica italiana.</strong><br><span>了解 DOC、DOCG、DOP 和 IGP 的主要区别。本页为文化拓展，不计入成绩。</span></p>
+        <button class="culture-image-button open-infographic" type="button" data-image="assets/docg-curiosita.png" data-title="DOCG" aria-label="Ingrandisci l’infografica DOCG">
+          <img class="infographic-base" src="assets/docg-curiosita.png" alt="科普图：DOCG 的定义、特点与代表葡萄酒 Chianti Classico DOCG。">
+          <span>点击图片放大</span>
+        </button>
+        <button class="culture-image-button open-infographic" type="button" data-image="assets/doc-dop-igp-curiosita.png" data-title="DOC, DOP e IGP" aria-label="Ingrandisci l’infografica DOC, DOP e IGP">
+          <img class="infographic-base" src="assets/doc-dop-igp-curiosita.png" alt="科普图：DOC、DOP 和 IGP 的区别、定义与意大利代表产品。">
+          <span>点击图片放大</span>
+        </button>
+        <p class="culture-note">Approfondimento culturale · 不计入成绩</p>
+        <div class="actions split-actions">
+          <button class="secondary previous" type="button" data-target="3">← Indietro <span>返回</span></button>
+          <button class="primary" id="continue-culture" type="button">Continua <span aria-hidden="true">→</span></button>
+        </div>
+      </article>
+    </section>
+
+    <section class="page" data-page="5" aria-labelledby="complete-title" hidden>
+      <article class="card final-card">
+        <div class="completion-mark" aria-hidden="true">✓</div>
+        <p class="part-label">Risultato</p>
+        <h2 id="complete-title">Complimenti! Hai completato l'esercizio!</h2>
+        <p class="lead">Ottimo lavoro! <span>你完成了本次阅读与词汇练习！</span></p>
+        <div class="score-summary">
+          <div><span>阅读填空得分</span><strong id="score-reading">0/6</strong></div>
+          <div><span>词汇连线得分</span><strong id="score-vocabulary">0/10</strong></div>
+          <div class="total"><span>总得分</span><strong id="score-total">0/16</strong></div>
+        </div>
+        <section class="final-note">
+          <h3>Ora sai…</h3>
+          <ul class="learning-outcomes">
+            <li>Comprendere un testo sulle eccellenze enogastronomiche italiane.</li>
+            <li>Comprendere parole legate all'alimentazione, alla qualità e al benessere.</li>
+            <li>Riconoscere espressioni utili come «originario di», «vale a dire» e «subire una crisi».</li>
+            <li>Comprendere il significato di nuove parole attraverso semplici definizioni in italiano.</li>
+            <li>Conoscere le principali differenze tra DOC, DOCG, DOP e IGP.</li>
+          </ul>
+        </section>
+        <div class="actions final-actions">
+          <button class="secondary previous" type="button" data-target="4">← Indietro <span>返回</span></button>
+          <button class="primary" id="restart" type="button">Ricomincia <span>重新开始</span></button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <dialog class="infographic-dialog" id="infographic-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-toolbar">
+      <strong id="dialog-title">Curiosità</strong>
+      <button id="close-infographic" type="button" aria-label="Chiudi l’infografica">×</button>
+    </div>
+    <img class="infographic-base" id="dialog-infographic" src="assets/doc-dop-igp-curiosita.png" alt="文化科普图放大版。">
+  </dialog>
+
+  <footer>好好意语 · Impariamo, passo dopo passo.</footer>
+  <script src="app.js"></script>
+</body>
+</html>
